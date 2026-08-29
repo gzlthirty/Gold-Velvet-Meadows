@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Velvet Meadows | An ICONS Music Festival</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#F3E5AB',
+                            dark: '#AA8C2C',
+                        },
+                        velvet: {
+                            DEFAULT: '#3E1C15',
+                            light: '#5C2D24',
+                        },
+                        meadow: '#F9F6F0',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Outfit"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .hero-bg {
+            /* A warm, golden-hour inspired gradient overlaying an abstract meadow texture */
+            background: linear-gradient(
+                to bottom,
+                rgba(62, 28, 21, 0.6),
+                rgba(212, 175, 55, 0.4)
+            ), url('https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            background-attachment: fixed;
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(to right, #F3E5AB, #D4AF37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans bg-meadow text-velvet">
+
+    <!-- Navigation -->
+    <nav class="absolute top-0 w-full z-50 p-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-gold-light font-serif text-2xl font-bold tracking-wider">GVM</div>
+            <div class="hidden md:flex space-x-8 text-gold-light font-medium tracking-wide">
+                <a href="#about" class="hover:text-white transition-colors">The Vision</a>
+                <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                <a href="#tickets" class="hover:text-white transition-colors">Tickets</a>
+            </div>
+            <button class="md:hidden text-gold-light">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg h-screen flex flex-col justify-center items-center text-center px-4 relative">
+        <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <p class="uppercase tracking-[0.3em] text-gold-light mb-6 font-medium text-sm md:text-base">An ICONS Music Festival</p>
+            <h1 class="text-6xl md:text-8xl lg:text-9xl font-serif font-bold mb-6 text-white leading-none shadow-sm">
+                Gold Velvet <br>
+                <span class="gold-gradient-text">Meadows</span>
+            </h1>
+            <p class="text-xl md:text-3xl font-serif italic text-gold-light mb-12">Where Music Blooms Under Golden Skies.</p>
+            <a href="#about" class="inline-block border-2 border-gold-light text-gold-light hover:bg-gold-light hover:text-velvet font-medium py-3 px-10 rounded-full transition-all duration-300 text-lg uppercase tracking-wider">
+                Enter the Meadow
+            </a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 md:px-12 max-w-5xl mx-auto text-center">
+        <h2 class="text-4xl md:text-5xl font-serif font-bold mb-10 text-velvet">The ICONS Experience</h2>
+        <div class="w-24 h-1 bg-gold mx-auto mb-10"></div>
+        <p class="text-xl md:text-2xl font-light leading-relaxed mb-8 text-gray-800">
+            Gold Velvet Meadows is an annual music festival created by ICONS, bringing together music, art, creativity, and community in an immersive open-air experience.
+        </p>
+        <p class="text-lg md:text-xl font-light leading-relaxed text-gray-600">
+            With its signature golden-meadow aesthetic, the festival represents the creative spirit and musical identity of the ICONS community. It is a sanctuary where creativity flows freely and the music never stops.
+        </p>
+    </section>
+
+    <!-- Experience Grid -->
+    <section id="experience" class="py-24 bg-velvet text-meadow px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-gold-light mb-4">What to Expect</h2>
+                <p class="text-lg font-light opacity-80 max-w-2xl mx-auto">A multi-sensory journey through sound, sight, and connection.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-velvet-light p-8 border border-gold-dark/30 rounded-t-full hover:-translate-y-2 transition-transform duration-300 text-center flex flex-col items-center">
+                    <div class="w-16 h-16 rounded-full border border-gold flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-4 text-gold-light">Live Performances</h3>
+                    <p class="font-light text-sm opacity-80">Discover a curated lineup of both emerging talents and established artists echoing across the open fields.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-velvet-light p-8 border border-gold-dark/30 rounded-b-full hover:-translate-y-2 transition-transform duration-300 text-center flex flex-col items-center mt-0 lg:mt-12">
+                    <div class="w-16 h-16 rounded-full border border-gold flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-4 text-gold-light">Creative Installations</h3>
+                    <p class="font-light text-sm opacity-80">Wander through larger-than-life art pieces that transform the landscape into a living gallery.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-velvet-light p-8 border border-gold-dark/30 rounded-t-full hover:-translate-y-2 transition-transform duration-300 text-center flex flex-col items-center">
+                    <div class="w-16 h-16 rounded-full border border-gold flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-4 text-gold-light">Themed Spaces</h3>
+                    <p class="font-light text-sm opacity-80">Explore distinct zones designed to inspire, relax, and transport you to different corners of the ICONS universe.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="bg-velvet-light p-8 border border-gold-dark/30 rounded-b-full hover:-translate-y-2 transition-transform duration-300 text-center flex flex-col items-center mt-0 lg:mt-12">
+                    <div class="w-16 h-16 rounded-full border border-gold flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-serif font-bold mb-4 text-gold-light">Community Events</h3>
+                    <p class="font-light text-sm opacity-80">Connect with fellow festival-goers through interactive workshops, pop-ups, and shared experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="tickets" class="py-24 px-6 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold text-velvet mb-6">Join the Community</h2>
+            <p class="text-lg text-gray-600 mb-10 font-light">Be part of the inaugural gathering under the golden skies. Registration for early access passes opens soon.</p>
+            <form class="flex flex-col md:flex-row justify-center max-w-lg mx-auto gap-4">
+                <input type="email" placeholder="Enter your email" class="px-6 py-4 rounded-full bg-white border border-gray-300 focus:outline-none focus:border-gold flex-grow font-light">
+                <button type="button" class="bg-gold hover:bg-gold-dark text-white font-medium py-4 px-8 rounded-full transition-colors duration-300 uppercase tracking-wide">Notify Me</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-velvet-light text-center py-12 border-t border-gold/20 text-gold-light/60 font-light text-sm">
+        <p class="font-serif italic text-lg mb-4 text-gold-light">Presented by ICONS</p>
+        <p>&copy; 2026 Gold Velvet Meadows. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
